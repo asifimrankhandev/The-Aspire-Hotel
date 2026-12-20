@@ -101,7 +101,7 @@ $roomsData = [
 
     'deluxe-family' => [
         'name' => 'Deluxe Family Room',
-        'price' => '₹3,200 + G.S.T.',
+        'price' => '₹4,000 + G.S.T.',
         'description' => 'Spacious room with one queen size and one single bed. Ideal for small families seeking comfort.',
         'size' => '38 M²',
         'beds' => '1 Queen Bed + 1 Single Bed',

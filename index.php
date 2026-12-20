@@ -100,7 +100,7 @@
         <div class="tariff-item">
           <span class="tariff-name">Deluxe Family Room</span>
           <span class="tariff-dash"></span>
-          <span class="tariff-price">₹3,200<span class="tariff-gst">+ G.S.T.</span></span>
+          <span class="tariff-price">₹4,000<span class="tariff-gst">+ G.S.T.</span></span>
         </div>
         <div class="tariff-item">
           <span class="tariff-name">Deluxe Double Room</span>
